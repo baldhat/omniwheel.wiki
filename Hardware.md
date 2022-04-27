@@ -9,10 +9,8 @@ Die Räder werden angetrieben von drei JK42HS34-0354 Schrittmotoren. Diese ermö
 Datenblatt Schrittmotoren: https://ecksteinimg.de/Datasheet/Schrittmotor/JK42HS34-0354/JK42HS34-0354.pdf
 
 Datenblatt Treiber: https://www.ti.com/lit/ds/symlink/drv8825.pdf
-Schrittmotor | Schrittmotor Treiber
-:-------------------------:|:-------------------------:
-![Schrittmotor](https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_motor.jpg) | ![Schrittmotor Treiber](https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_driver_drv8825.jpg)
 
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_motor.jpg" width="500"> <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_driver_drv8825.jpg" width="500"> 
 
 ***
 
@@ -21,14 +19,14 @@ Der Raspberry Pi 4 ist ein Singleboard Computer, welcher das Gehirn des Roboters
 
 RaspberryPi 4 Product Brief: https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-product-brief.pdf
 
-![Raspberry Pi 4](https://github.com/baldhat/omniwheel/blob/dev/resources/images/raspberrypi.jpg)
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/raspberrypi.jpg" width="500">
 
 ***
 
 ### DC-DC Spannungswandler
 Der LM-2596 Step Down DC-DC Voltage Converter hat eine Input Spanne von 4-40V und eine Output-Spanne von 1.25-37V. Der Spannungswandler wird dafür genutzt den Raspberry Pi mit 5V zu versorgen. 
 
-![Voltage Converter](https://github.com/baldhat/omniwheel/blob/dev/resources/images/voltage_converter.jpg)
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/voltage_converter.jpg" width="500">
 
 ***
 
@@ -39,22 +37,21 @@ Prozessor Datasheet: https://www.pjrc.com/teensy/IMXRT1060RM_rev2.pdf
 
 Teensy Website: https://www.pjrc.com/store/teensy41.html
 
-Teensy 4.1| Platine mit Teensy und DRV8825
-:-------------------------:|:-------------------------:
-![Teensy 4.1](https://github.com/baldhat/omniwheel/blob/dev/resources/images/teensy41.jpg) | ![Platine mit Teensy und DRV8825](https://github.com/baldhat/omniwheel/blob/dev/resources/images/platine.jpg)
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/teensy41.jpg" width="500"> <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/platine.jpg" width="500">
 
 ***
 
 ### LiPo Batterien
 Zur Stromversorgung des Roboters werden zwei 3S Lipo Akkus verwendet, welche den Roboter mit 22-24.6V versorgen. 
-![LiPo Akku](https://github.com/baldhat/omniwheel/blob/dev/resources/images/batterie.jpg)
+
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/batterie.jpg" width="500">
 
 ***
 
 ### PS4 Controller
 Zur manuellen Steuerung des Roboters kann ein PS4 Controller verwendet werden, welcher über Bluetooth mit dem RaspberryPi verbunden wird und so Bewegungsbefehle senden kann.
 
-![PS4 Controller](https://github.com/baldhat/omniwheel/blob/dev/resources/images/controller.jpg)
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/controller.jpg" width="500">
 
 ***
 
@@ -62,8 +59,12 @@ Zur manuellen Steuerung des Roboters kann ein PS4 Controller verwendet werden, w
 Die Intel Realsense Serie ist eine Reihe von Kameras und Lidaren für das Tiefensehen. Hier wird das Lidar L515 verwendet um eine 3D Punktewolke zu erstellen. Die Punktewolke kann später verwendet werden um SLAM-Algorithmen für Lokalisierung und Mapping zu testen. Das Lidar ist über die USB3 Schnitstelle am RaspberryPi angeschlossen. 
 Das Lidar wurde aufgrund seines geringen Gewichts und der geringen Größe, als auch wegen seiner hohen Auflösungsfähigkeit ausgewählt.
 
-![L515 Lidar](https://github.com/baldhat/omniwheel/blob/dev/resources/images/l515.jpg)
+Website: https://www.intelrealsense.com/lidar-camera-l515/
+
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/l515.jpg" width="500">
 
 ***
 
 ## Wiring Diagram
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/Schematic_Omniwheel_2022-04-27.svg">
+<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/omniwheel_system_overview.svg" width=800>
