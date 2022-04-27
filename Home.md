@@ -15,6 +15,7 @@ TODO kurze Beschreibung der Projektaufgabe und Ergebnisse
 * Teensy Node
 * Controller Publisher
 * Waypoint Action Server
+* Path Visualizer
 * Transformationen
 * Rviz2 und URDF
 * Realsense SDK
