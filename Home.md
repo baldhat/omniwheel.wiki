@@ -3,7 +3,7 @@
 
 
 ## Aufbau der Dokumentation
-* Hardware
+* [Hardware](https://github.com/baldhat/omniwheel/wiki/Hardware)
 * PlatformIO
 * Kommunikation mit den Schrittmotor-Treibern (Microsteps, Loop vs Timer, Optimierungen)
 * Forward Kinematics und Beschleunigung
