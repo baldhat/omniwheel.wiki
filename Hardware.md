@@ -23,13 +23,47 @@ RaspberryPi 4 Product Brief: https://datasheets.raspberrypi.com/rpi4/raspberry-p
 
 ![Raspberry Pi 4](https://github.com/baldhat/omniwheel/blob/dev/resources/images/raspberrypi.jpg)
 
+***
+
 ### DC-DC Spannungswandler
-Der LM-2596 Step Down DC-DC Voltage Converter hat eine Input Spanne von 4-40V und eine Output-Spanne von 1.25-37V.
+Der LM-2596 Step Down DC-DC Voltage Converter hat eine Input Spanne von 4-40V und eine Output-Spanne von 1.25-37V. Der Spannungswandler wird dafür genutzt den Raspberry Pi mit 5V zu versorgen. 
+
+![Voltage Converter](https://github.com/baldhat/omniwheel/blob/dev/resources/images/voltage_converter.jpg)
+
+***
 
 ### Teensy 4.1
+Der Teensy ist ein Microcontroller, welcher eingesetzt wird um die Motor-Treiber anzusprechen und Bewegungsbefehle in Motor-Befehle umzurechnen. Es handelt sich beim Teensy 4.1 um einene IMXRT1062 Prozessor mit 600MHz Clock Frequenz und 512KB RAM. Der Teensy wurde ausgewählt, da ein Arduino Uno nicht die nötige CPU Frequenz hat um die Schrittmotor-Treiber mit ausreichender Geschwindigkeit anzusprechen, da beim Micro-Stepping mit 32 Zwischenschritten Perioden im zweistelligen Mikrosekunden-Bereich notwendig sind.
+
+Prozessor Datasheet: https://www.pjrc.com/teensy/IMXRT1060RM_rev2.pdf
+
+Teensy Website: https://www.pjrc.com/store/teensy41.html
+
+Teensy 4.1| Platine mit Teensy und DRV8825
+:-------------------------:|:-------------------------:
+![Teensy 4.1](https://github.com/baldhat/omniwheel/blob/dev/resources/images/teensy41.jpg) | ![Platine mit Teensy und DRV8825](https://github.com/baldhat/omniwheel/blob/dev/resources/images/platine.jpg)
+
+***
 
 ### LiPo Batterien
+Zur Stromversorgung des Roboters werden zwei 3S Lipo Akkus verwendet, welche den Roboter mit 22-24.6V versorgen. 
+![LiPo Akku](https://github.com/baldhat/omniwheel/blob/dev/resources/images/batterie.jpg)
+
+***
 
 ### PS4 Controller
+Zur manuellen Steuerung des Roboters kann ein PS4 Controller verwendet werden, welcher über Bluetooth mit dem RaspberryPi verbunden wird und so Bewegungsbefehle senden kann.
 
-### Intel Realsense L515 und D455
+![PS4 Controller](https://github.com/baldhat/omniwheel/blob/dev/resources/images/controller.jpg)
+
+***
+
+### Intel Realsense L515
+Die Intel Realsense Serie ist eine Reihe von Kameras und Lidaren für das Tiefensehen. Hier wird das Lidar L515 verwendet um eine 3D Punktewolke zu erstellen. Die Punktewolke kann später verwendet werden um SLAM-Algorithmen für Lokalisierung und Mapping zu testen. Das Lidar ist über die USB3 Schnitstelle am RaspberryPi angeschlossen. 
+Das Lidar wurde aufgrund seines geringen Gewichts und der geringen Größe, als auch wegen seiner hohen Auflösungsfähigkeit ausgewählt.
+
+![L515 Lidar](https://github.com/baldhat/omniwheel/blob/dev/resources/images/l515.jpg)
+
+***
+
+## Wiring Diagram
