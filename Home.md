@@ -5,8 +5,8 @@ TODO kurze Beschreibung der Projektaufgabe und Ergebnisse
 ## Aufbau der Dokumentation
 * [Hardware](https://github.com/baldhat/omniwheel/wiki/Hardware)
 * [PlatformIO mit Teensy](https://github.com/baldhat/omniwheel/wiki/PlatformIO-mit-Teensy)
-* Kommunikation mit den Schrittmotor-Treibern (Microsteps, Loop vs Timer, Optimierungen)
-* Forward Kinematics und Beschleunigung
+* [Motor-Treiber Code](https://github.com/baldhat/omniwheel/wiki/Motor-Treiber-Code)
+* [Forward Kinematics](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics)
 * Kommunikationsprotokoll
 * Inverse Kinematics
 * Standardwerte
