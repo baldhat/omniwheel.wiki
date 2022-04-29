@@ -4,7 +4,7 @@ PlatformIO ist ein Multi-Platform Buildsystem und Library Manager und wird auf a
 https://docs.platformio.org/en/latest//core/index.html
 
 ### Installation
-Zur Installation reicht es aus den Schritten auf der offiziellen PlatformIO Website (https://docs.platformio.org/en/latest//core/installation.html) zu folgen. PlatformIO Core muss sowohl auf dem Computer auf dem entwickelt werden soll als auch auf dem RaspberryPi installiert sein. 
+Zur Installation reicht es aus den Schritten auf der offiziellen PlatformIO Website (https://docs.platformio.org/en/latest//core/installation.html) zu folgen. PlatformIO Core muss sowohl auf dem Computer auf dem entwickelt werden soll als auch auf dem RaspberryPi installiert sein. Desweiteren muss der RaspberryPi über einen Internetzugang verfügen, eine Verbindung über das lokale Netzwerk reicht nicht aus.
 Anschließend wird der RaspberryPi als Remote Agent registriert:
 
 `pio remote agent start`
