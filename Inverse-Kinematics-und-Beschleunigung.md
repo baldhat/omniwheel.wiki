@@ -15,6 +15,7 @@ Die Geschwindigkeit der Räder für die Translation lässt sich aus der Projekti
 
 Die Grafik zeigt die Projektion des Translationsvektors mit Winkel alpha auf die Bewegungsaxen der einzelnen Motoren. Quelle: https://www.researchgate.net/profile/Fernando-Ribeiro-16/publication/228786543_Three_omni-directional_wheels_control_on_a_mobile_robot/links/0deec522f23a113c0a000000/Three-omni-directional-wheels-control-on-a-mobile-robot.pdf?origin=publication_detail
 
+Um die maximale Geschwindigkeit der Motoren nicht zu überschreiten sind sowohl Translations- als auch Winkelgeschwindigkeits-Anteile der Räder begrenzt. Für die Drehung des Roboters stehen 30% der maximalen Drehgeschwindigkeit eines Rades zur Verfügung, zur Translation 70%. Die Geschwindigkeiten werden an die Steuerung im Intervall von 0 bis 1 übergeben. Möchte man also den Roboter mit voller Geschwindigkeit nach vorne fahren lassen, sendet man als Winkel 0, als Geschwindigkeit 1 und als Rotationsgeschwindigkeit 0. Dann fährt der Roboter mit 70% seiner maximalen Radgeshwindigkeit nach vorne. Möchte man währenddessen, dass sich der Roboter mit maximaler Geschwindigkeit nach links dreht, so sendet man zusätzlich eine 1 für die Rotationsgeschwindigkeit. 
 
 Der Code zu diesem Abschnitt befindet sich in der Funktion udpateTargets(Command command).
 
