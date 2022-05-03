@@ -26,7 +26,7 @@ Anstelle der Führung einer Status-Variablen und der Überprüfung dieser bei je
 Die Motortreiber unterstüzten Micro-Stepping mit bis zu 32 Zwischenschritten. Eine höhere Zahl von Micro-Steps führt zu einer geringeren Periodendauer der Step-Pulse aber auch zu einer gleichmäßigeren Motorbewegung. Um einen passenden Kompromiss zwischen diesen beiden Auswirkungen zu finden sind die Micro-Steps einstellbar und können zur Laufzeit programmatisch geändert werden.
 
 
-Links:
+###Links:
 
 Datenblatt des DRV8825 Treibers: https://www.ti.com/lit/ds/symlink/drv8825.pdf
 
