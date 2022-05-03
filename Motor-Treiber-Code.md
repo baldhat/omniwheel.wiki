@@ -21,7 +21,7 @@ Die Richtung der Motordrehung wird den Treibern über den DIR-Pin mitgeteilt. Al
 ### Optimierungen
 Um die Laufzeit eines einzelnen Schleifendurchlaufs zu minimieren wurden einige Optimierungen im Code durchgeführt, welche hier erläutert werden sollen.
 
-Statt der digitalWrite-Funktionen der Arduino-Bibliothek, welche weiteres Verhalten neben dem Setzen eines digitalen Pins beinhalten, werden die Hardware-Register der Pins direkt gesetzt. Dies ist um ein Vielfaches schneller als die Arduino-Funktionen.
+Statt der digitalWrite-Funktionen der Arduino-Bibliothek, welche weiteres Verhalten neben dem Setzen eines digitalen Pins beinhalten, werden die Hardware-Register der Pins direkt gesetzt. Dies ist um ein Vielfaches schneller als die Arduino-Funktionen. Die Vorgehensweise wird in [diesem Post](https://forum.pjrc.com/threads/57717-port-and-toggle-question-T4?p=216620&viewfull=1#post216620) beschrieben. 
 
 Anstelle der Führung einer Status-Variablen und der Überprüfung dieser bei jedem Status-Wechsel oder einer Überprüfung des Pin-Status bei jedem Status-Wechsel wird der Pin-Status nicht explizit überprüft, sondern der Bitwise-XOR-Operator wechselt den Pin-Status implizit ohne Kenntnis des derzeitigen Status.
 
