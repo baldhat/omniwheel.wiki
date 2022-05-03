@@ -1,1 +1,7 @@
-TODO
+### Konfiguration
+Der Teensy kann die Motoren mit unterschiedlichen Maximalgeschwindigkeiten, Maximalbeschleunigungen und Micro Step Einstellungen ansprechen. Diese können wir im Abschnitt [Kommunikationsprotokoll](https://github.com/baldhat/omniwheel/wiki/Kommunikationsprotokoll) gezeigt eingestellt werden. Der Teensy speichert diese Werte dann im EEPROM. Zuständig dafür ist die [configuration.cpp Datei](https://github.com/baldhat/omniwheel/blob/dev/teensy/src/configuration.cpp). Hier werden die EEPROM Adressen der jeweiligen Werte verwaltet und in den EEPROM geschrieben sowie aus ihm gelesen. 
+
+Die Konfigurationswerte werden bei jedem Start des Teensies aus dem EEPROM gelesen und in die entsprechenden Variablen im Hauptprogramm geschrieben. Anschließend werden die entsprechenden Pins für die eingestellten Micro Steps gesetzt und die von den Micro Steps abhängige Anzahl von Micro Steps pro Motorumdrehung.
+
+### Batteriespannung
+Derzeit sind die Parameter, welche genutzt werden um die am Voltage-Divider-Pin gemessene Spannung in die tatsächliche Batteriespannung umzuwandeln, noch fest im Code geschrieben. Diese könnten ebenfalls als konfigurierbare Parameter im EEPROM gespeichert und über die serielle Schnittstelle abänderbar gemacht werden.
