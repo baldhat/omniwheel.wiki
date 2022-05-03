@@ -27,6 +27,9 @@ Die Motortreiber unterstüzten Micro-Stepping mit bis zu 32 Zwischenschritten. E
 
 
 Links:
+
 Datenblatt des DRV8825 Treibers: https://www.ti.com/lit/ds/symlink/drv8825.pdf
+
 Erklärungsartikel zu Schrittmotoren: https://kem.industrie.de/elektromotoren/was-sind-schrittmotoren-welche-typen-gibt-es-und-wie-funktionieren-sie/
+
 Anleitungsartikel zum DRV8825 Treiber: https://www.makerguides.com/drv8825-stepper-motor-driver-arduino-tutorial/
