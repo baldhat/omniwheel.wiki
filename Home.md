@@ -1,6 +1,6 @@
-# Dokumentation: Praxisprojekt zur Programmierung eines Omni-Wheel-Roboters
+# Dokumentation: Praxisprojekt zur Programmierung eines Omni Wheel Roboters
 ## Übersicht Themenbereich
-TODO kurze Beschreibung der Projektaufgabe und Ergebnisse
+Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es erlaubt die drei Motoren eines Omni Wheel Roboters so anzusprechen, dass der Roboter Translationen und Rotationen auf der Ebene unabhängig voneinander ausführen kann. Im Verlauf des Projektes wurde die Aufgabenstellung erweitert um die Erstellung eines ROS2 Netzwerks und die Anbindung der Steuerung an dieses. Dadurch kann der Roboter modularer gestaltet werden und es konnten Fähigkeiten wie Wegpunktfahrten und Sensordaten-Visualisierung hinzugefügt werden.
 
 ## Aufbau der Dokumentation
 * [Hardware](https://github.com/baldhat/omniwheel/wiki/Hardware)
@@ -11,6 +11,7 @@ TODO kurze Beschreibung der Projektaufgabe und Ergebnisse
 * Inverse Kinematics
 * Standardwerte
 * Controller-Steuerung und Visualisierung mit simplem Python Programm
+* Einführung in ROS2 und Installation
 * ROS2 Komponenten Übersicht
 * Teensy Node
 * Controller Publisher
