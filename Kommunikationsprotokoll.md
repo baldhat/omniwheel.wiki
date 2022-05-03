@@ -28,3 +28,6 @@ Zusätzlich zu diesen Befehlen meldet der Teensy alle 50ms über die serielle Sc
 In der Tabelle sind zwei verschiedene Zustände angegeben, die bestimmen wann ein Befehl zulässig ist. Der Roboter ist im eingeschalteten Zustand stets in einem der beiden Zustände "Bereit" oder "Fahrmodus". Im Fahrmodus sind die Motoren eingeschaltet und der Roboter sendet seine durchgeführten Schritte. Im Zustand "Bereit" sind die Motoren ausgeschalten und es können Standardwerte geändert und ausgelesen werden. Das Auslesen der Batteriespannung ist in beiden Modi möglich.
 
 Das Verhalten, dass der Roboter alle 100ms einen neuen Fahrbefehl erwartet oder ansonsten stoppt wird nicht im Teensy umgesetzt, sondern auf der Ebene der ROS2 Node. Siehe hierzu [Teensy Node](https://github.com/baldhat/omniwheel/wiki/Teensy-Node).
+
+### Parser
+Um Befehle zu parsen liest der Teensy solange aus der seriellen Schnittstelle, bis eine schließende gescheifte Klammer gefunden wird. Anschließend wird überprüft ob das Befehlszeichen in der Liste der verfügbaren Befehle zu finden ist. Falls ja, werden verfügbare Parameter eingelesen. Aus den Parametern und dem Befehlszeichen wird ein Command-Objekt erstellt, welches für die weitere Verarbeitung des Commands zur Verfügung gestellt wird.
