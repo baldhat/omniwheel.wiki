@@ -19,7 +19,7 @@ Um die maximale Geschwindigkeit der Motoren nicht zu überschreiten sind sowohl 
 
 So ergbit sich zusammenfassend für die Inverse Kinematik folgende Formel:
 
-<img src="https://render.githubusercontent.com/render/math?math=(v_a,v_b,v_c)=v \cdot v_{max} \cdot 0.7 \cdot \begin{pmatrix} cos(30-\alpha) \\ cos(150-\alpha) \\ cos(270-\alpha) \end{pmatrix} \pm \omega \cdot 0.3 \cdot \omega_{max}"> [(1)](https://mdpi-res.com/d_attachment/sensors/sensors-16-01658/article_deploy/sensors-16-01658.pdf)
+<img src="https://render.githubusercontent.com/render/math?math=(v_a,v_b,v_c)=v \cdot v_{max} \cdot 0.7 \cdot \begin{pmatrix} cos(30-\alpha) \\ cos(150-\alpha) \\ cos(270-\alpha) \end{pmatrix} %2b \omega \cdot 0.3 \cdot \omega_{max}"> [(1)](https://mdpi-res.com/d_attachment/sensors/sensors-16-01658/article_deploy/sensors-16-01658.pdf)
 
 mit v zwischen 0 und 1, omega zwischen 0 und 1 und alpha zwischen 0° und 360°.
 
