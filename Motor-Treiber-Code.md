@@ -18,6 +18,10 @@ Aufgrund der oben genannten Probleme habe ich mich für die Variante entschieden
 
 Die Richtung der Motordrehung wird den Treibern über den DIR-Pin mitgeteilt. Alle 50ms wird dieser Pin bei Bedarf neu gesetzt, siehe [Kinematik/Beschleunigung](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics/).
 
+Zur Umwandlung der Geschwindigkeit eines Rades in Metern pro Sekunde in die Dauer zwischen zwei Schritten in Mikrosekunden wurde folgende Formel verwendet:
+
+![f1]
+
 ### Optimierungen
 Um die Laufzeit eines einzelnen Schleifendurchlaufs zu minimieren wurden einige Optimierungen im Code durchgeführt, welche hier erläutert werden sollen.
 
@@ -35,3 +39,6 @@ Datenblatt des DRV8825 Treibers: https://www.ti.com/lit/ds/symlink/drv8825.pdf
 Erklärungsartikel zu Schrittmotoren: https://kem.industrie.de/elektromotoren/was-sind-schrittmotoren-welche-typen-gibt-es-und-wie-funktionieren-sie/
 
 Anleitungsartikel zum DRV8825 Treiber: https://www.makerguides.com/drv8825-stepper-motor-driver-arduino-tutorial/
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{1000000}{velocity\cdot%20motorRevsPerSecondPerMeterPerSecond\cdot%20stepsPerRev}
