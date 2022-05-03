@@ -1,5 +1,5 @@
 ### Problembeschreibung
-Die erste Aufgabe in der Erstellung einer Steuerung für den Omniwheel Roboter bestand darin, die Schrittmotoren korrekt anzusprechen und mit der korrekten Geschwindigkeit zu drehen. Die Schrittmotortreiber wandeln High-Low-Spannungswechsel um in Schritte. Die Pulse müssen also mit einer möglichst gleichmäßigen Frequenz ohne große Unterschiede in der Periode geschickt werden. Die Frequenz der Pulse ist dann proportional zur Radgeschwindigkeit. 
+Die erste Aufgabe in der Erstellung einer Steuerung für den Omniwheel Roboter bestand darin, die Schrittmotoren korrekt anzusprechen und mit der korrekten Geschwindigkeit zu drehen. Die Schrittmotortreiber wandeln High-Low-Spannungswechsel in Schritte um. Jedes Mal, wenn sich die Spannung am Step-Pin ändert führt der Motor einen halben Schritt aus. Die Pulse müssen also mit einer möglichst gleichmäßigen Frequenz ohne große Unterschiede in der Periode geschickt werden. Die Frequenz der Pulse ist dann proportional zur Radgeschwindigkeit. 
 
 ### Lösungsansätze
 In meiner Arbeit an der Steuerung habe ich zwei Ansätze zur Erzeugung der Motorpulse in Erwägung gezogen:
@@ -24,3 +24,9 @@ Statt der digitalWrite-Funktionen der Arduino-Bibliothek, welche weiteres Verhal
 Anstelle der Führung einer Status-Variablen und der Überprüfung dieser bei jedem Status-Wechsel oder einer Überprüfung des Pin-Status bei jedem Status-Wechsel wird der Pin-Status nicht explizit überprüft, sondern der Bitwise-XOR-Operator wechselt den Pin-Status implizit ohne Kenntnis des derzeitigen Status.
 
 Die Motortreiber unterstüzten Micro-Stepping mit bis zu 32 Zwischenschritten. Eine höhere Zahl von Micro-Steps führt zu einer geringeren Periodendauer der Step-Pulse aber auch zu einer gleichmäßigeren Motorbewegung. Um einen passenden Kompromiss zwischen diesen beiden Auswirkungen zu finden sind die Micro-Steps einstellbar und können zur Laufzeit programmatisch geändert werden.
+
+
+Links:
+Datenblatt des DRV8825 Treibers: https://www.ti.com/lit/ds/symlink/drv8825.pdf
+Erklärungsartikel zu Schrittmotoren: https://kem.industrie.de/elektromotoren/was-sind-schrittmotoren-welche-typen-gibt-es-und-wie-funktionieren-sie/
+Anleitungsartikel zum DRV8825 Treiber: https://www.makerguides.com/drv8825-stepper-motor-driver-arduino-tutorial/
