@@ -8,8 +8,8 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Motor-Treiber Code](https://github.com/baldhat/omniwheel/wiki/Motor-Treiber-Code)
 * [Inverse Kinematics / Beschleunigung](https://github.com/baldhat/omniwheel/wiki/Inverse-Kinematics-und-Beschleunigung)
 * [Kommunikationsprotokoll](https://github.com/baldhat/omniwheel/wiki/Kommunikationsprotokoll)
-* Forward Kinematics
-* Standardwerte
+* [Forward Kinematics](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics)
+* [Standardwerte](https://github.com/baldhat/omniwheel/wiki/Standardwerte)
 * Controller-Steuerung und Visualisierung mit simplem Python Programm
 * Einführung in ROS2 und Installation
 * ROS2 Komponenten Übersicht
