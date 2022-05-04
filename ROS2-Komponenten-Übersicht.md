@@ -22,3 +22,17 @@ Der Frame Publisher ist ein manuell erstellter Publisher für Koordinatentransfo
 
 ### [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
 Die Lidar Node stellt über das RealsenseSDK eine Verbindung mit dem L515 Solid State Lidar her und erstellt aus dessen Daten eine Punktewolke, welche sie auf dem /lidar/points-Topic published. Die Lidar Node muss ebenfalls auf dem RaspberryPi ausgeführt werden.
+
+
+## Hinweise zur Ausführung
+Die Teensy Node und der PSController (Controller Publisher) werden auf dem RaspberryPi beim Hochfahren automatisch gestartet. Die Lidar Node muss manuell ausgeführt werden, siehe hierzu den dazugehörigen Abschnitt.
+
+Das Launch-File all.launch.py im launch-Ordner des omniwheel-Packages startet auf dem PC alle zur Visualisierung und Steuerung nötigen Nodes:
+* Path Visualizer
+* Path Executor
+* Frame Publisher
+* Robot State Publisher
+* Joint State Publisher
+* RViz2
+
+Zum manuellen Starten einzelner Nodes, siehe jeweiligen Abschnitt.
