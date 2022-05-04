@@ -10,7 +10,6 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Kommunikationsprotokoll](https://github.com/baldhat/omniwheel/wiki/Kommunikationsprotokoll)
 * [Forward Kinematics](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics)
 * [Konfiguration](https://github.com/baldhat/omniwheel/wiki/Konfiguration)
-* Controller-Steuerung und Visualisierung mit simplem Python Programm
 * Einführung in ROS2 und Installation
 * ROS2 Komponenten Übersicht
 * Teensy Node
@@ -24,3 +23,11 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * Lidar Publisher
 * Mögliche Anknüpfpunkte
 * Quellen und weiterführende Links
+
+## Codestruktur
+Der Ordner 'teensy' enthält das PlatformIO Projekt mit dem Code für den Microcontroller.
+Im Ordner 'omniwheel_ros' befinden sich die ROS2 Packages. Die Packages tf_transformations und realsense-ros wurden aus Github Repositories geklont.
+
+Im Package omniwheel befinden sich der Controller Publisher, die Python Implementation des Lidar Publishers, der Waypoint Action Server, der Path Visualizer, der Frame Publisher und die Teensy Node.
+Im Package omniwheel_interfaces befinden sich die dazugehörigen Interfaces für Messages, Services und Actions.
+Das Package omniwheel_visualizations enthält eine rviz2-Konfigurationsdatei zur Anzeige der Pointcloud2 Messages und des Roboters, ein URDF Description File zur Beschreibung des Robotermodells, und ein Launch File welches die Robot Description und die nötigen Joint States veröffentlicht, sowie rviz2 mit der genannten Konfiguration startet.
