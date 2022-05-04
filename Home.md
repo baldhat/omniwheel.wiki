@@ -12,11 +12,11 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Konfiguration](https://github.com/baldhat/omniwheel/wiki/Konfiguration)
 * [Einführung in ROS2 und Installation](https://github.com/baldhat/omniwheel/wiki/Einf%C3%BChrung-in-ROS2-und-Installation)
 * [ ROS2 Komponenten Übersicht](https://github.com/baldhat/omniwheel/wiki/ROS2-Komponenten-%C3%9Cbersicht)
-* Teensy Node
-* Controller Publisher
-* Systemd Services
-* Waypoint Action Server
-* Path Visualizer
+* [Teensy Node](https://github.com/baldhat/omniwheel/wiki/Teensy-Node)
+* [Controller Publisher](https://github.com/baldhat/omniwheel/wiki/Controller-Publisher)
+* [Systemd Services](https://github.com/baldhat/omniwheel/wiki/Systemd-Services)
+* [Path Visualizer](https://github.com/baldhat/omniwheel/wiki/Path-Visualizer)
+* [Path Executor](https://github.com/baldhat/omniwheel/wiki/Path-Executor)
 * Transformationen
 * Rviz2 und URDF
 * Realsense SDK
