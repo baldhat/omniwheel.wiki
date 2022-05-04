@@ -21,4 +21,4 @@ Der Path Executor beinhaltet einen Action Server, welcher es ermöglicht Wegpunk
 Der Frame Publisher ist ein manuell erstellter Publisher für Koordinatentransformationen, in diesem Fall für den /odom Frame. Der Robot State Publisher und Joint State Publisher sind fertige Packages, welche ebenfalls Koordinatentransformationen und Roboter-Beschreibungen (definiert im URDF-File, siehe [URDF](https://github.com/baldhat/omniwheel/wiki/Transformationen,-URDF-und-RViz2)) veröffentlichen können.
 
 ### [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
-Die Lidar Node
+Die Lidar Node stellt über das RealsenseSDK eine Verbindung mit dem L515 Solid State Lidar her und erstellt aus dessen Daten eine Punktewolke, welche sie auf dem /lidar/points-Topic published. Die Lidar Node muss ebenfalls auf dem RaspberryPi ausgeführt werden.
