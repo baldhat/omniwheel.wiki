@@ -17,10 +17,9 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Systemd Services](https://github.com/baldhat/omniwheel/wiki/Systemd-Services)
 * [Path Visualizer](https://github.com/baldhat/omniwheel/wiki/Path-Visualizer)
 * [Path Executor](https://github.com/baldhat/omniwheel/wiki/Path-Executor)
-* Transformationen
-* Rviz2 und URDF
+* [Transformationen, URDF und RViz2](https://github.com/baldhat/omniwheel/wiki/Transformationen,-URDF-und-RViz2)
 * Realsense SDK
-* Lidar Publisher
+* [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
 * Mögliche Anknüpfpunkte
 * Quellen und weiterführende Links
 
