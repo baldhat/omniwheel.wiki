@@ -10,8 +10,8 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Kommunikationsprotokoll](https://github.com/baldhat/omniwheel/wiki/Kommunikationsprotokoll)
 * [Forward Kinematics](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics)
 * [Konfiguration](https://github.com/baldhat/omniwheel/wiki/Konfiguration)
-* Einführung in ROS2 und Installation
-* ROS2 Komponenten Übersicht
+* [Einführung in ROS2 und Installation](https://github.com/baldhat/omniwheel/wiki/Einf%C3%BChrung-in-ROS2-und-Installation)
+* [ ROS2 Komponenten Übersicht](https://github.com/baldhat/omniwheel/wiki/ROS2-Komponenten-%C3%9Cbersicht)
 * Teensy Node
 * Controller Publisher
 * Systemd Services
