@@ -46,13 +46,13 @@ Nach der ROS2 Installation müssen noch Abhängigkeiten installiert werden. Fehl
 `c:\opt\ros\foxy\x64\python.exe -m pip install pygame transforms3d`
 
 ## RQt
-RQt, kurz für ROS Qt, nach dem GUI Framework Qt, bietet durch Plugins viele Möglichkeit zur Visualisierung und Steuerung des ROS Graph und der ROS Nodes. So kann beispielsweise eine graphische Übersicht über die verschiedenen Nodes, Topics und Services erstellt werden, es können Services angesprochen werden, auf Topics gelauscht und gepublished werden und vieles mehr.
+[RQt](https://docs.ros.org/en/foxy/Concepts/About-RQt.html), kurz für ROS Qt, aufbauend auf dem GUI Framework Qt, bietet durch Plugins viele Möglichkeiten zur Visualisierung und Steuerung des ROS Graph und der ROS Nodes. So kann beispielsweise eine graphische Übersicht über die verschiedenen Nodes, Topics und Services erstellt, Services angesprochen und auf Topics gelauscht und gepublished werden.
 
 RQt ist in der Standardinstallation von ROS2 enthalten und kann über die Konsole gestartet werden:
 
 `rqt`
 
-Einmal gestartet können über den Reiter 'Plugins' Ansichten ausgewählt und hinzugefügt werden.
+Einmal gestartet können über den Reiter 'Plugins' Views ausgewählt und hinzugefügt werden.
 
 ## Links
 * Offizielle ROS2 Tutorials: https://docs.ros.org/en/foxy/Tutorials.html
