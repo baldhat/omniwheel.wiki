@@ -41,6 +41,9 @@ Auf dem RaspberryPi ist die Installation sehr einfach über Debian Packages mög
 
 Auf einem Ubuntu PC oder einer virtuellen Ubuntu Maschine ist die Installation wie oben möglich. Auf Windows gibt es mit `choco` ebenfalls eine relativ einfache Installationsmöglichkeit: https://ms-iot.github.io/ROSOnWindows/GettingStarted/SetupRos2.html. 
 
+Nach der ROS2 Installation müssen noch Abhängigkeiten installiert werden. Fehlt beispielsweise das transforms3d oder pygame package, so muss dieses mithilfe von pip in den site-packages Ordner des verwendeten Python Environments installiert werden. Beispielsweise für Windows:
+c:\opt\ros\foxy\x64\python.exe -m pip install pygame transforms3d
+
 ## Links
 * Offizielle ROS2 Tutorials: https://docs.ros.org/en/foxy/Tutorials.html
 * Weitere Installationsmöglichkeiten: https://docs.ros.org/en/foxy/Installation.html
