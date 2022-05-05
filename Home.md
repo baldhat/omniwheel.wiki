@@ -2,13 +2,6 @@
 ## Übersicht Themenbereich
 Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es erlaubt die drei Motoren eines Omni Wheel Roboters so anzusprechen, dass der Roboter Translationen und Rotationen auf der Ebene unabhängig voneinander ausführen kann. Im Verlauf des Projektes wurde die Aufgabenstellung erweitert um die Erstellung eines ROS2 Graphen und die Anbindung der Steuerung an diesen. Dadurch kann der Roboter modularer gestaltet werden und es konnten Fähigkeiten wie Wegpunktfahrten und Sensordaten-Visualisierung hinzugefügt werden.
 
-## Technologien
-Eine kurze Liste der verwendeten Programmiersprachen und Frameworks:
-* C++ für den Microcontroller Code und Teile des ROS2 Graphen
-* Python für die meisten ROS2 Nodes
-* ROS2
-* PlatformIO für die Programmierung des Microcontrollers
-
 ## Aufbau der Dokumentation
 * [Hardware](https://github.com/baldhat/omniwheel/wiki/Hardware)
 * [PlatformIO mit Teensy](https://github.com/baldhat/omniwheel/wiki/PlatformIO-mit-Teensy)
@@ -29,6 +22,14 @@ Eine kurze Liste der verwendeten Programmiersprachen und Frameworks:
 * [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
 * [Mögliche Anknüpfpunkte](https://github.com/baldhat/omniwheel/wiki/M%C3%B6gliche-Ankn%C3%BCpfpunkte)
 * Quellen und weiterführende Links
+
+
+## Technologien
+Eine kurze Liste der verwendeten Programmiersprachen und Frameworks:
+* C++ für den Microcontroller Code und Teile des ROS2 Graphen
+* Python für die meisten ROS2 Nodes
+* ROS2
+* PlatformIO für die Programmierung des Microcontrollers
 
 ## Codestruktur
 Der Ordner 'teensy' enthält das PlatformIO Projekt mit dem Code für den Microcontroller.
