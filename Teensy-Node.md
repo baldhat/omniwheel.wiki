@@ -28,10 +28,12 @@ Die Pose des Roboters wird zu Beginn im Ursprung mit Ausrichtung entlang der pos
 ## ROS Schnitstellen:
 Subscriber auf Topics:
 * controller_value
+
 Publisher auf Topics:
 * odom
 * motor_state
 * battery_state
+
 Server für Services:
 * enable_motors
 * drive_config
