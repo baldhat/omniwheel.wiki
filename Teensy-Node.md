@@ -1,6 +1,6 @@
 Link zum Code: https://github.com/baldhat/omniwheel/blob/dev/omniwheel_ros/src/omniwheel/omniwheel/teensy_node.py
 
-## Aufgaben
+## Funktionen
 
 ### Verbindung mit dem Teensy
 Zu Beginn des Programmes wird versucht eine Verbindung mit der seriellen Schnittstelle des Teensies herzustellen. Gelingt dies nicht, bricht das Programm ab, da die Verbindung zur Aufgabenerfüllung notwendig ist. Bei seriellen Verbindungen wird die Verbindungsgeschwindigkeit üblicherweise beim Aufbau der Verbindung als Baudrate angegeben. Dies ist auch hier der Fall, allerdings ignoriert der Teensy die Baudrate und verwendet standardmäßig die durch die USB Verbindung maximal zulässige Geschwindigkeit.
