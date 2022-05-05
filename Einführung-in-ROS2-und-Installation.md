@@ -1,6 +1,8 @@
 # ROS2
 Das Robot Operating System 2 basiert auf dem Publish/Subscribe Prinzip und bietet eine Möglichkeit die unterschiedlichen Komponenten eines Roboters auf einfache Art und Weise miteinander zu verbinden. Die Komponenten werden durch sogenannte Nodes dargestellt, welche sich gegenseitige im Netzwerk finden und miteinander kommunizieren können. Die Nodes bilden zusammen den ROS Graph und sind nur lose gekoppelt. So können die Nodes beispielsweise in unterschiedlichen Programmiersprachen erstellt werden (C++ und Python werden nativ unterstützt, weitere sogenannte Client Libraries werden von der Community zur Verfügung gestellt). Zur Kommunikation können die Nodes auf "Topics" Nachrichten veröffentlichen und auf diese horchen.
 
+**Die offiziellen ROS2 Tutorials sind sehr zu empfehlen und sollten vor der Arbeit mit dem vorliegenden Code durchgearbeitet werden. (Link siehe Seitenende)**
+
 ROS2 Concepts: https://docs.ros.org/en/foxy/Concepts.html
 
 ## Kommunikationsmöglichkeiten
