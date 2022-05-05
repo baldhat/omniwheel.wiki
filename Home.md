@@ -11,7 +11,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Forward Kinematics](https://github.com/baldhat/omniwheel/wiki/Forward-Kinematics)
 * [Konfiguration](https://github.com/baldhat/omniwheel/wiki/Konfiguration)
 * [Einführung in ROS2 und Installation](https://github.com/baldhat/omniwheel/wiki/Einf%C3%BChrung-in-ROS2-und-Installation)
-* [ ROS2 Komponenten Übersicht](https://github.com/baldhat/omniwheel/wiki/ROS2-Komponenten-%C3%9Cbersicht)
+* [ROS2 Komponenten Übersicht](https://github.com/baldhat/omniwheel/wiki/ROS2-Komponenten-%C3%9Cbersicht)
 * [Teensy Node](https://github.com/baldhat/omniwheel/wiki/Teensy-Node)
 * [Controller Publisher](https://github.com/baldhat/omniwheel/wiki/Controller-Publisher)
 * [Systemd Services](https://github.com/baldhat/omniwheel/wiki/Systemd-Services)
@@ -20,7 +20,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Transformationen, URDF und RViz2](https://github.com/baldhat/omniwheel/wiki/Transformationen,-URDF-und-RViz2)
 * Realsense SDK
 * [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
-* Mögliche Anknüpfpunkte
+* [Mögliche Anknüpfpunkte](https://github.com/baldhat/omniwheel/wiki/M%C3%B6gliche-Ankn%C3%BCpfpunkte)
 * Quellen und weiterführende Links
 
 ## Codestruktur
