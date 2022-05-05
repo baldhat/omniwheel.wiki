@@ -20,6 +20,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Transformationen, URDF und RViz2](https://github.com/baldhat/omniwheel/wiki/Transformationen,-URDF-und-RViz2)
 * Realsense SDK
 * [Lidar Node](https://github.com/baldhat/omniwheel/wiki/Lidar-Publisher)
+* [Custom ROS Interfaces](https://github.com/baldhat/omniwheel/wiki/Custom-Interfaces)
 * [Mögliche Anknüpfpunkte](https://github.com/baldhat/omniwheel/wiki/M%C3%B6gliche-Ankn%C3%BCpfpunkte)
 * Quellen und weiterführende Links
 
