@@ -26,7 +26,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 
 
 ## Technologien
-Eine kurze Liste der verwendeten Programmiersprachen und Frameworks:
+Eine Liste der wichtigsten verwendeten Programmiersprachen und Frameworks:
 * C++ für den Microcontroller Code und Teile des ROS2 Graphen
 * Python für die meisten ROS2 Nodes
 * ROS2
