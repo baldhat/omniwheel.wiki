@@ -9,7 +9,7 @@ Mithilfe des RealsenseSDK wurde eine Node erstellt, welche die Lidar Daten in ei
 
 Die Lidar Node in C++ bietet einen Service /enable_lidar an, welcher die Veröffentlichung der Punktewolke an- und ausschaltet. 
 
-Durch das Feld 'frame_id' im Header der PointCloud2-Messages wird mitgeteilt, in welchem Frame die Daten aufgenommen wurden.
+Durch das Feld 'frame_id' im Header der [PointCloud2-Messages ](http://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/PointCloud2.html)wird mitgeteilt, in welchem Frame die Daten aufgenommen wurden.
 
 Realsense Viewer:
 
