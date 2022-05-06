@@ -58,3 +58,7 @@ Um die Logs eines Services anzuzeigen:
 `sudo journalctl -u <name>.service -e`
 
 Die Flagge `-u` erlaubt die Auswahl der Logs eines bestimmten Services, die Flagge `-e` spezifiziert, dass direkt zum Ende des Logs gesprungen werden soll.
+
+
+### Links:
+Systemd Manpage: https://man7.org/linux/man-pages/man1/systemd.1.html
