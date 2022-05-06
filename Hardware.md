@@ -16,7 +16,10 @@ Datenblatt Schrittmotoren: https://ecksteinimg.de/Datasheet/Schrittmotor/JK42HS3
 
 Datenblatt Treiber: https://www.ti.com/lit/ds/symlink/drv8825.pdf
 
-<img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_motor.jpg" width="500"> <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_driver_drv8825.jpg" width="500"> 
+<p align="middle">
+    <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_motor.jpg" width="48%"> 
+    <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/stepper_driver_drv8825.jpg" width="48%"> 
+</p>
 
 ***
 
