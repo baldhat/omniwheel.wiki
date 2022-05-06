@@ -25,7 +25,7 @@ Notwendige Packages kompilieren:
 
 Starten der Node:
 
-`ros2 run omniwheel path_executor`
+`ros2 run omniwheel path_exec
 
 **Notwendige andere Nodes**:
 * Teensy Node
