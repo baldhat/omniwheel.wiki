@@ -51,3 +51,5 @@ RViz2 ist in der ROS2 Installation enthalten.
 | ---------------- | --------------- |
 | <img src="https://user-images.githubusercontent.com/22983362/167080205-b1fadf49-e311-42de-889a-f050db61049a.png"> | <img src="https://user-images.githubusercontent.com/22983362/167087234-1d465909-c8a1-43a8-86d7-706015f2e9d8.png"> |
 
+Links: https://github.com/ros2/rviz
+
