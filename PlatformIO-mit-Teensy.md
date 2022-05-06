@@ -42,5 +42,7 @@ Bei Problemen während des Kompilierens kann es helfen auf dem Remote-Computer (
 `pio remote run --target upload --force-remote`
 
 ### Offizielle Dokumentation und Links:
+
 PlatformIO Remote Command: https://docs.platformio.org/en/latest/plus/pio-remote.html
+
 PlatformIO Quick Start: https://docs.platformio.org/en/latest/core/quickstart.html
