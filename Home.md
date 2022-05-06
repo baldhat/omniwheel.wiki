@@ -21,7 +21,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Intel Realsense und Lidar Node](https://github.com/baldhat/omniwheel/wiki/Intel-Realsense-und-Lidar-Node)
 * [Custom ROS Interfaces](https://github.com/baldhat/omniwheel/wiki/Custom-Interfaces)
 * [Mögliche Anknüpfpunkte](https://github.com/baldhat/omniwheel/wiki/M%C3%B6gliche-Ankn%C3%BCpfpunkte)
-* Quellen und weiterführende Links
+* [Links und Quellen](https://github.com/baldhat/omniwheel/wiki/Links-und-Quellen)
 
 
 ## Technologien
