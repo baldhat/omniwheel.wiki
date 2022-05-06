@@ -1,6 +1,7 @@
 ### Chassis und Räder
 Das Gestell und die Räder wurden von einem Vorgänger-Projekt übernommen. Es handelt sich um ein Zylinderförmiges Gestellt mit 35cm Durchmesser und einer Höhe von 9cm. Die Omni-Wheels sind in Abständen von 120° mit ihren Achsen radial angebracht. Diese Anordnung ermöglicht das holonomische Fahrverhalten des Roboters, mehr dazu im Abschnitt Forward Kinematics. Die Räder messen einen Radius von 5cm.
 
+
 ***
 
 ### Schrittmotoren und Treiber
