@@ -2,6 +2,11 @@
 Das Gestell und die Räder wurden von einem Vorgänger-Projekt übernommen. Es handelt sich um ein Zylinderförmiges Gestellt mit 35cm Durchmesser und einer Höhe von 9cm. Die Omni-Wheels sind in Abständen von 120° mit ihren Achsen radial angebracht. Diese Anordnung ermöglicht das holonomische Fahrverhalten des Roboters, mehr dazu im Abschnitt Forward Kinematics. Die Räder messen einen Radius von 5cm.
 
 
+<p align="middle">
+  <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/robot.jpg" width="48%" />
+  <img src="https://github.com/baldhat/omniwheel/blob/dev/resources/images/rad.jpg" width="48%" /> 
+</p>
+
 ***
 
 ### Schrittmotoren und Treiber
