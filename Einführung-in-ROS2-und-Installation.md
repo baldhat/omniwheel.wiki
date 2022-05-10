@@ -56,6 +56,8 @@ RQt ist in der Standardinstallation von ROS2 enthalten und kann über die Konsol
 
 Einmal gestartet können über den Reiter 'Plugins' Views ausgewählt und hinzugefügt werden.
 
+RQt kann sehr gut verwendet werden um Nodes zu debuggen. Treten beispielsweise in der Kommunikation zwischen zwei Nodes Probleme auf, so können die Nodes mithilfe von RQt einzeln angesprochen werden oder auf das betroffene Topic gelauscht werden, um Fehlerquellen zu eliminieren.
+
 ## Links
 * Offizielle ROS2 Tutorials: https://docs.ros.org/en/foxy/Tutorials.html
 * Weitere Installationsmöglichkeiten: https://docs.ros.org/en/foxy/Installation.html
