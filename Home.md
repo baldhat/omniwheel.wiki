@@ -23,7 +23,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 * [Custom ROS Interfaces](https://github.com/baldhat/omniwheel/wiki/Custom-Interfaces)
 * [Mögliche Anknüpfpunkte](https://github.com/baldhat/omniwheel/wiki/M%C3%B6gliche-Ankn%C3%BCpfpunkte)
 * [Links und Quellen](https://github.com/baldhat/omniwheel/wiki/Links-und-Quellen)
-* [Powerpoint Präsentation](https://github.com/baldhat/omniwheel/blob/dev/resources/PPPr%C3%A4sentation.pptx)
+* [Powerpoint Präsentation](https://github.com/baldhat/omniwheel/raw/dev/resources/PPPr%C3%A4sentation.pptx)
 
 
 ## Technologien
