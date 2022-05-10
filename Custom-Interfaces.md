@@ -13,3 +13,5 @@ Services:
 * [EnableMotors.srv](https://github.com/baldhat/omniwheel/blob/dev/omniwheel_ros/src/omniwheel_interfaces/srv/EnableMotors.srv): Enthält als Request und Response jeweils eine einfache Boolean, welche den zu setzenden bzw. tatsächlichen Status der Motoren enthält.
 * [SetPose.srv](https://github.com/baldhat/omniwheel/blob/dev/omniwheel_ros/src/omniwheel_interfaces/srv/SetPose.srv): Enthält als Request und Response jeweils eine Pose, welche die zu setzende bzw. tatsächliche Pose des Roboters enthält.
 
+Anleitungsartikel zur Erstellung von Interfaces in ROS2:
+https://docs.ros.org/en/foxy/Tutorials/Custom-ROS2-Interfaces.html
