@@ -4,6 +4,7 @@ Ziel des Praxisprojektes war die Programmierung einer Motorsteuerung, welche es 
 
 ## Aufbau der Dokumentation
 * [Hardware](https://github.com/baldhat/omniwheel/wiki/Hardware)
+* [Verbindungsaufbau mit Raspberry Pi](https://github.com/baldhat/omniwheel/wiki/Verbindungsaufbau-Raspberry-Pi)
 * [PlatformIO mit Teensy](https://github.com/baldhat/omniwheel/wiki/PlatformIO-mit-Teensy)
 * [Motor-Treiber Code](https://github.com/baldhat/omniwheel/wiki/Motor-Treiber-Code)
 * [Inverse Kinematics / Beschleunigung](https://github.com/baldhat/omniwheel/wiki/Inverse-Kinematics-und-Beschleunigung)
