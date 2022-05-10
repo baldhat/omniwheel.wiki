@@ -9,4 +9,4 @@ Das kinematische Modell berechnet aus der Drehung der drei Räder die Translatio
 
 <img src="https://render.githubusercontent.com/render/math?math=\omega = \frac{v_a %2b v_b - 2v_c}{3R}">
 
-Die Gleichung für alpha Unterscheidet sich von der im oben angegebenen Paper, da diese den Winkel von der x-Achse aus messen, wir aber von der y-Achse.
+Die Gleichung für alpha Unterscheidet sich von der im oben angegebenen Paper, da in diesem der Winkel von der x-Achse aus gemessen wird, wir aber von der y-Achse aus messen.
