@@ -38,3 +38,5 @@
 * TF2 Tutorial: https://docs.ros.org/en/foxy/Tutorials/Tf2/Introduction-To-Tf2.html
 * RViz2: https://github.com/ros2/rviz
 * Lidarslam ROS2: https://github.com/rsasaki0109/lidarslam_ros2
+* WinSCP: https://winscp.net/eng/download.php
+* VNC Viewer: https://www.realvnc.com/en/connect/download/viewer/
